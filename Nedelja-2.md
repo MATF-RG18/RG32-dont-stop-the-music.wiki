@@ -1,0 +1,1 @@
+Ove nedelje sam postavila pod i kockicu kao glavni objekat. Sledece nedelje planiram da se pozabavim sporednim objektima i "rupama" koje ce kockica izbegavati tokom igrice.
