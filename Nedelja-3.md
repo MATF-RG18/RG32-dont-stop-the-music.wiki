@@ -1,0 +1,1 @@
+Ove nedelje sam napravila jednostavna kretanja kocke, koju kamera prati. Napravila sam "rupu" koju kocka treba da obidje. Sledece nedelje planiram da se pozabavim putanjom kocke i ostalim objektima.![projekat](https://github.com/MATF-RG18/RG32-dont-stop-the-music/blob/master/Screenshot/week3.png)
