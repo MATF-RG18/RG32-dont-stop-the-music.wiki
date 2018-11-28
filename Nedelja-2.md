@@ -1,1 +1,1 @@
-Ove nedelje sam postavila pod i kockicu kao glavni objekat. Sledece nedelje planiram da se pozabavim sporednim objektima i "rupama" koje ce kockica izbegavati tokom igrice.
+Ove nedelje sam postavila pod i kockicu kao glavni objekat. Sledece nedelje planiram da se pozabavim sporednim objektima i "rupama" koje ce kockica izbegavati tokom igrice.![pod i kockica, nista vise za sad ](https://github.com/MATF-RG18/RG32-dont-stop-the-music/blob/master/Screenshot/ScreenshotNedelja2.png)
